@@ -1,4 +1,4 @@
-# info wow
+# info wowow
 <details>
 <summary>fandoms</summary>
 
